@@ -1,8 +1,13 @@
 # **Project Portfolio** 
 
-## Trello link
-
+## Documents
+* Trello link
 [https://trello.com/invite/b/67be963826f66fa6e1d43bb6/ATTI87f23a75a1d9d5c24817832d5edcb2f346986356/local-event-finder](https://trello.com/invite/b/67be963826f66fa6e1d43bb6/ATTI87f23a75a1d9d5c24817832d5edcb2f346986356/local-event-finder)
+
+* Google Docs
+https://docs.google.com/document/d/1K2HbuJE6w_nvpPUQ9kyV3FT1fDEFW47KZWukcqiQ4vc/edit?tab=t.5lhpjiltvf6m
+
+* Figma: https://www.figma.com/design/jh1lUxFLG3TfY2OczU98By/PM-%26-Dev-%3A-Better-me?node-id=0-1&t=3rOXSmxs1s0VFZPR-1
 
 ## DAY 1
 

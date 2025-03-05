@@ -35,10 +35,11 @@
 
 ## Schedule
 
-### PM ###
+**PM**
 * D1: Create project document
 * D1: Setup Trello Boards: Local Event Finder Lists: Todo, WIP, Done 
-## Dev ##
+
+**Dev**
 * D1: Sketch wireframe: draw homepage \+ results ly 
 * D2-3: Code city dropdown \+ button search \- (list 3 cities)
 * D4: Code result page+ event data
@@ -48,10 +49,11 @@
 
 ## Schedule Modified (**Updated on March 04, 2025**)
 
-### PM ###
+**PM**
 * D1: Create project document
 * D1: Setup Trello Boards Local Event FInder Lists: Todo, WIP, Done
-## Dev Tasks ##
+
+**Dev Tasks**
 * D1: Sketch wireframe: draw homepage \+ results ly 
 * D2-3: Code city dropdown \+ button search \- (list 3 cities) 
 * D4-5: Code result page+ event data 
@@ -84,9 +86,9 @@ All features should be tested well with simple test-case, and file bugs if encou
 | :---- | :---- | :---- | :---- |
 |   |   |   |   |
 
-Use Google Sheets, Issues (github), or directly add them into the description of the card in Trello.
+Use `Issues (github)`(https://github.com/TinySonhh/webapp-local-event-finder/issues), and also directly add them into the description of the card in Trello.
 
-All features must be verified ( In test board)before moving to “done“
+All features must be verified (IN TEST board) before moving to “done“
 
 ## RISKS
 
@@ -121,5 +123,10 @@ See Trello for history:
 - [ ] Trello for all tasked status and details.
 
 We are using a free version of Trello, so there are less features (Calendar) supported, and hard to track by Gantt or timeline. In this project we just use cards as the main management way to do.
+
+**Trello Calendar**:
+
+![image](https://github.com/user-attachments/assets/3d418a00-1a0b-4d91-a017-a4b2c5444ceb)
+
 
 In next projects, we will use JIRA, which is great for developing major apps. As Trello and JIRA are both products of Atlassian.net, we will transfer this Trello project into Jira, in the next update.
